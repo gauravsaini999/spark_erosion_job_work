@@ -1,69 +1,237 @@
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
+    <main>
+      {/* HERO */}
+
+      <section className="homeHero">
+        <div className="homeHeroContent">
+          <p className="eyebrow">GAURAV ENTERPRISES / SAINI SPARK</p>
+
+          <h1>
+            EDM & Spark Erosion
+            <br />
+            Job Work in Delhi
+          </h1>
+
+          <p className="heroDescription">
+            Precision EDM and spark erosion job work in Khyala, Delhi, backed by
+            25 years of experience.
+          </p>
+
+          <div className="heroActions">
+            <a href="tel:+919868717372" className="button primary">
+              Call Now
+            </a>
+
+            <a
+              href="https://wa.me/919868717372"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="button secondary"
+              style={{ color: "black" }}
+            >
+              WhatsApp
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* FEATURED FACTORY PHOTO */}
+
+      <section className="homeFactory">
         <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
+          src="/images/factory/factory-01.jpg"
+          alt="EDM machining workshop at Gaurav Enterprises Saini Spark in Khyala Delhi"
+          width={1600}
+          height={1067}
           priority
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+      </section>
+
+      {/* SERVICES */}
+
+      <section className="section">
+        <div className="sectionHeading">
+          <p className="eyebrow">OUR SERVICES</p>
+
+          <h2>EDM & Spark Erosion Job Work</h2>
+
+          <p>
+            Machining services for suitable dies, moulds, tools and engineering
+            components.
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        <div className="serviceGrid">
+          <Link href="/services/edm-job-work" className="serviceCard">
+            <span>01</span>
+
+            <h3>EDM Job Work</h3>
+
+            <p>
+              Precision EDM machining for suitable industrial and engineering
+              applications.
+            </p>
+
+            <strong>Learn More →</strong>
+          </Link>
+
+          <Link href="/services/spark-erosion" className="serviceCard">
+            <span>02</span>
+
+            <h3>Spark Erosion Job Work</h3>
+
+            <p>
+              Spark erosion machining for detailed cavities, profiles and
+              components.
+            </p>
+
+            <strong>Learn More →</strong>
+          </Link>
         </div>
-      </main>
-    </div>
+      </section>
+
+      <section className="section">
+        <div className="sectionHeading">
+          <p className="eyebrow">WHY WORK WITH US</p>
+
+          <h2>Experience you can see.</h2>
+        </div>
+
+        <div className="trustGrid">
+          <div>
+            <strong>25</strong>
+            <h3>Years Experience</h3>
+            <p>
+              Approximately 25 years of EDM and spark erosion job work
+              experience.
+            </p>
+          </div>
+
+          <div>
+            <strong>01</strong>
+            <h3>F-755 Machine</h3>
+            <p>
+              Our workshop uses an F-755 machine for our EDM and spark erosion
+              work.
+            </p>
+          </div>
+
+          <div>
+            <strong>04</strong>
+            <h3>Typical Applications</h3>
+            <p>
+              Cooler tanks, buckets, tubs and motorcycle visor-related work.
+            </p>
+          </div>
+
+          <div>
+            <strong>01</strong>
+            <h3>Khyala Workshop</h3>
+            <p>Located at DSIIDC Sheds, A-Block, Khyala, Delhi.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* EXPERIENCE */}
+
+      <section className="experienceSection">
+        <div>
+          <p className="eyebrow">EXPERIENCE</p>
+
+          <div className="experienceNumber">25</div>
+
+          <h2>
+            Years of EDM &
+            <br />
+            Spark Erosion Experience
+          </h2>
+        </div>
+
+        <div>
+          <p>
+            Gaurav Enterprises / Saini Spark has been carrying out EDM and spark
+            erosion job work in Delhi for approximately 25 years.
+          </p>
+
+          <p>
+            Our work includes applications such as cooler tanks, buckets, tubs
+            and motorcycle visors.
+          </p>
+
+          <Link href="/about" className="textLink">
+            About Our Business →
+          </Link>
+        </div>
+      </section>
+
+      {/* WORK */}
+
+      <section className="section">
+        <div className="sectionHeading">
+          <p className="eyebrow">OUR WORKSHOP</p>
+
+          <h2>Our Factory</h2>
+
+          <p>Take a look at our actual workshop and machining equipment.</p>
+        </div>
+
+        <div className="homeGallery">
+          <Image
+            src="/images/factory/factory-02.jpg"
+            alt="EDM machinery at Gaurav Enterprises Saini Spark"
+            width={1000}
+            height={700}
+          />
+
+          <Image
+            src="/images/factory/factory-03.jpg"
+            alt="Spark erosion machining equipment in Delhi workshop"
+            width={1000}
+            height={700}
+          />
+
+          <Image
+            src="/images/factory/factory-04.jpg"
+            alt="Machining facility at Saini Spark Khyala Delhi"
+            width={1000}
+            height={700}
+          />
+        </div>
+
+        <div className="centerButton">
+          <Link href="/factory" className="button secondary">
+            View Full Factory →
+          </Link>
+        </div>
+      </section>
+
+      {/* LOCATION */}
+
+      <section className="locationSection">
+        <p className="eyebrow">LOCATION</p>
+
+        <h2>Khyala, Delhi</h2>
+
+        <p>
+          Gaurav Enterprises / Saini Spark
+          <br />
+          2/14, DSIIDC Sheds, A-Block
+          <br />
+          Khyala, Delhi 110018
+          <br />
+          Opposite A-Block Post Office
+          <br />
+          Near 830 Bus Stand
+        </p>
+
+        <Link href="/contact" className="button primary">
+          Contact Us
+        </Link>
+      </section>
+    </main>
   );
 }
